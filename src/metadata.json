@@ -1,0 +1,8 @@
+
+{
+  "name": "SmartMeds - AI Health Assistant",
+  "description": "An AI-powered health assistant that analyzes user-provided symptoms to offer potential diagnoses, descriptions, precautions, and lifestyle recommendations. Features text and voice input for ease of use.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
